@@ -25,9 +25,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |**Identificador**|CSU01|
 | :- | :- |
 |**Nome**|Inserir dinheiro|
-
 |**Atores**|Cliente|
-| :- | :- |
 |**Sumário**|<p>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única</p><p>nota de papel-moeda.</p>|
 |**Complexidade**|Médio|
 |**Regras de Negócio**|N/D|
