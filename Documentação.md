@@ -66,7 +66,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |**Sumário**|Um único bilhete de transporte é impresso.|
 |**Complexidade**|Fácil|
 |**Regras de Negócio**|N/D|
-|**Pré-condições**|N/D|
+|**Pré-condições**|o usuário ter inserido um papel-moeda|
 |**Pós-condição**|Um bilhete é impresso e seu valor é debitado do saldo|
 
 ||disponível.|
