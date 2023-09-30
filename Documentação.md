@@ -121,21 +121,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 1. **Tela principal**
 
-Saldo Atual
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/919e11ad-c4a8-47e7-8cbf-ba69f066f95f)
 
-R$ 2,00
-
-Valor
-
-Inserir
-
-Emitir
-
-Troco
-
-**Sistema de Emissão de Passagens**
-
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.003.png)
 
 
 
