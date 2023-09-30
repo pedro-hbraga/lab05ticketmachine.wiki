@@ -1,8 +1,14 @@
-#**Engenharia de Requisitos**
+TICKET MACHINE - INSPEÇÃO PROF. CALEBE DE PAULA BIANCHINI
+
+DATA DE ENTREGA: ---
+
+
+
+1. # **Engenharia de Requisitos**
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um  bilhete  quando  um  cliente  insere  a  quantia  correta  para  pagar  a  passagem.  As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
 
-## ***Catálogo dos Atores***
+1. ## ***Catálogo dos Atores***
 
 
 |**Ator**|**Descrição**|
@@ -10,15 +16,15 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |Cliente|Usuário da máquina de vender bilhetes.|
 
 
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.001.jpeg)***Diagrama dos Casos de Uso***
+1. ![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.001.jpeg)***Diagrama dos Casos de Uso***
 
 ![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.002.png)
 
 
 
- ## ***Especificação dos Casos de Uso***
+1. ## ***Especificação dos Casos de Uso***
 
-**CSU01 – Inserir dinheiro**
+1. **CSU01 – Inserir dinheiro**
 
 
 |**Identificador**|CSU01|
@@ -57,7 +63,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 
 
-**CSU02 – Solicitar bilhete**
+1. **CSU02 – Solicitar bilhete**
 
 
 |**Identificador**|CSU02|
@@ -116,9 +122,9 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ||3\. O Sistema zera o valor do saldo.|
 ||<p>3\. O sistema informa o saldo atual. Caso</p><p>de Uso é encerrado.</p>|
 
-## ***Protótipos***
+1. ## ***Protótipos***
 
-**Tela principal**
+1. **Tela principal**
 
 Saldo Atual
 
@@ -138,9 +144,9 @@ Troco
 
 
 
- # **Projeto Orientado a Objetos**
+1. # **Projeto Orientado a Objetos**
 
- ## ***Diagrama de Classes Principal***
+1. ## ***Diagrama de Classes Principal***
 
 ![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.004.jpeg)
 
@@ -155,18 +161,18 @@ Troco
 ![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.006.png)
 
 
- ***Diagrama de Seqüência – Solicitar bilhete***
+1. ***Diagrama de Seqüência – Solicitar bilhete***
 
 ![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.007.png)
 
 
- ## ***Diagrama de Seqüência – Solicitar troco***
+1. ## ***Diagrama de Seqüência – Solicitar troco***
 
 ![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.008.jpeg)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
- # **Inspeção**
+1. # **Inspeção**
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente  onde  foram  encontrados.  Classifique  os  defeitos  por  categoria  (veja  tabela abaixo) e quanto à severidade (baixa/média/alta).
 
 Tabela 1. Defeitos de requisitos [Shull 1998].
@@ -192,7 +198,7 @@ Tabela 2. Defeitos de código [Jones 2009].
 |Dados|<p>Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um</p><p>vetor/matriz).</p>|
 
 
- # **Referências**
+1. # **Referências**
 
 Pötter,  H.;  Schots,  M.  ,  2011.  InspectorX:  *Um  Jogo  para  o  Aprendizado  em  Inspeção  de Software*. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 
