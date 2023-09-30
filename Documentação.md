@@ -35,7 +35,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |**Pontos de Extensão**|N/D|
 
 
-|**Fluxo Principal**||
+|**Fluxo Principal**|
 | :-: | :- |
 |**Ações do Ator**|**Ações do Sistema**|
 |<p>1\. O Cliente insere uma nota de papel-</p><p>moeda.</p>||
