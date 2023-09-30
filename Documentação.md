@@ -3,7 +3,7 @@
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um  bilhete  quando  um  cliente  insere  a  quantia  correta  para  pagar  a  passagem.  As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
 
-1. ## ***Catálogo dos Atores***
+## ***1.1 Catálogo dos Atores***
 
 
 |**Ator**|**Descrição**|
@@ -11,15 +11,15 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |Cliente|Usuário da máquina de vender bilhetes.|
 
 
-***Diagrama dos Casos de Uso***
+***1.2 Diagrama dos Casos de Uso***
 
 ![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/91d8dc5b-7b1e-4160-b0ce-4e8cc4d8ce65)
 
 
 
-1. ## ***Especificação dos Casos de Uso***
+ ## ***1.3 Especificação dos Casos de Uso***
 
-1. **CSU01 – Inserir dinheiro**
+ **1.3.1 CSU01 – Inserir dinheiro**
 
 
 |**Identificador**|CSU01|
@@ -56,7 +56,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 
 
-1. **CSU02 – Solicitar bilhete**
+ **1.3.2 CSU02 – Solicitar bilhete**
 
 
 |**Identificador**|CSU02|
@@ -90,7 +90,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 
 
-**1.3.2 CSU03 – Solicitar troco**
+**1.3.3 CSU03 – Solicitar troco**
 
 
 |**Identificador**|CSU03|
@@ -114,45 +114,45 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ||3\. O Sistema zera o valor do saldo.|
 ||<p>3\. O sistema informa o saldo atual. Caso</p><p>de Uso é encerrado.</p>|
 
-1. ## ***Protótipos***
+1. ## ***1.4 Protótipos***
 
-1. **Tela principal**
+ **1.4.1 Tela principal**
 
 ![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/919e11ad-c4a8-47e7-8cbf-ba69f066f95f)
 
 
 
 
-1. # **Projeto Orientado a Objetos**
+# **2 Projeto Orientado a Objetos**
 
-1. ## ***Diagrama de Classes Principal***
+ ## ***2.1 Diagrama de Classes Principal***
 
 ![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/9cd362f4-60f2-48ec-9f13-cd14f12c99f6)
 
 
 
-1. ***Diagrama de Classes de interação***
+ ***2.2 Diagrama de Classes de interação***
 
 ![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/82532126-d61d-4e28-8fea-d9d788d3ee64)
 
 
-1. ## ***Diagrama de Seqüência – Inserir dinheiro***
+ ## ***2.3 Diagrama de Seqüência – Inserir dinheiro***
 
 ![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/a4eac07a-d8d2-4646-8678-da391c1ce81c)
 
 
-1. ***Diagrama de Seqüência – Solicitar bilhete***
+ ***2.4 Diagrama de Seqüência – Solicitar bilhete***
 
 ![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/830eda3f-c4af-4a22-8099-9c6b96298794)
 
 
-1. ## ***Diagrama de Seqüência – Solicitar troco***
+ ## ***2.5 Diagrama de Seqüência – Solicitar troco***
 
 ![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/f6eb0557-7569-4d34-bbf6-67b716d14869)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
-1. # **Inspeção**
+ # **3 Inspeção**
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente  onde  foram  encontrados.  Classifique  os  defeitos  por  categoria  (veja  tabela abaixo) e quanto à severidade (baixa/média/alta).
 
 Tabela 1. Defeitos de requisitos [Shull 1998].
@@ -178,7 +178,7 @@ Tabela 2. Defeitos de código [Jones 2009].
 |Dados|<p>Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um</p><p>vetor/matriz).</p>|
 
 
-1. # **Referências**
+ # **4 Referências**
 
 Pötter,  H.;  Schots,  M.  ,  2011.  InspectorX:  *Um  Jogo  para  o  Aprendizado  em  Inspeção  de Software*. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 
