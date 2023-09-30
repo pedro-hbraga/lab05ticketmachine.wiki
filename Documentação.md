@@ -146,12 +146,12 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 1. ***Diagrama de Seqüência – Solicitar bilhete***
 
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.007.png)
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/830eda3f-c4af-4a22-8099-9c6b96298794)
 
 
 1. ## ***Diagrama de Seqüência – Solicitar troco***
 
-![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/ef40c679-100d-4084-af68-4468763d3f27)
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/f6eb0557-7569-4d34-bbf6-67b716d14869)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
