@@ -11,9 +11,9 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |Cliente|Usuário da máquina de vender bilhetes.|
 
 
-1. ![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.001.jpeg)***Diagrama dos Casos de Uso***
+***Diagrama dos Casos de Uso***
 
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.002.png)
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/91d8dc5b-7b1e-4160-b0ce-4e8cc4d8ce65)
 
 
 
