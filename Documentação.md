@@ -130,17 +130,18 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 1. ## ***Diagrama de Classes Principal***
 
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.004.jpeg)
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/9cd362f4-60f2-48ec-9f13-cd14f12c99f6)
 
 
 
 1. ***Diagrama de Classes de interação***
 
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.005.png)
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/82532126-d61d-4e28-8fea-d9d788d3ee64)
+
 
 1. ## ***Diagrama de Seqüência – Inserir dinheiro***
 
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.006.png)
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/a4eac07a-d8d2-4646-8678-da391c1ce81c)
 
 
 1. ***Diagrama de Seqüência – Solicitar bilhete***
@@ -150,7 +151,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 1. ## ***Diagrama de Seqüência – Solicitar troco***
 
-![](Aspose.Words.4030f44d-2fce-4f55-a9db-32c1028c6a60.008.jpeg)
+![image](https://github.com/pedro-hbraga/lab05ticketmachine/assets/73506802/ef40c679-100d-4084-af68-4468763d3f27)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
