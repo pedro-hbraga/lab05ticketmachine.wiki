@@ -70,7 +70,6 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |**Pós-condição**|Um bilhete é impresso e seu valor é debitado do saldo|
 
 ||disponível.|
-| :- | :- |
 |**Pontos de Inclusão**|N/D|
 |**Pontos de Extensão**|N/D|
 
