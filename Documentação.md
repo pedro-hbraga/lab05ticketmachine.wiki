@@ -39,7 +39,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 | :-: | :- |
 |**Ações do Ator**|**Ações do Sistema**|
 |<p>1\. O Cliente insere uma nota de papel-</p><p>moeda.</p>||
-||<p>2\. O Sistema mostra uma mensagem</p><p>informando	para	o	Cliente	aguardar alguns instantes.</p>|
+||<p>2\. O Sistema mostra uma mensagem</p><p>informando	para o Cliente aguardar alguns instantes.</p>|
 ||<p>3\. O Sistema valida a nota de papel-moeda</p><p>inserida.</p>|
 ||<p>4\. O Sistema adiciona o valor ao saldo</p><p>disponível.</p>|
 ||<p>5\. O Sistema informa que a nota de papel-</p><p>moeda foi aceita.</p>|
